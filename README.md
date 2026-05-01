@@ -53,5 +53,5 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tushar-KG&color=blue&style=flat" alt="Profile views" />
+  <img src="https://visitcount.itsvg.in/api?id=Tushar-KG&label=Profile%20Views&color=1&icon=5&pretty=true" />
 </p>
